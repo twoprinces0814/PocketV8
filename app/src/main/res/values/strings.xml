@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">PocketV8</string>
+    <string name="app_subtitle">PocketV8 · Motion Sound Simulator</string>
+
+    <!-- Preset (engine sound) names -->
+    <string name="preset_name_0">V8 Muscle</string>
+    <string name="preset_name_1">Supercar Scream</string>
+    <string name="preset_name_2">Tractor</string>
+    <string name="preset_name_3">Robot Steps</string>
+    <string name="preset_name_4">Nürburgring</string>
+
+    <!-- Main screen -->
+    <string name="hint_swipe_preset">← Swipe or tap arrows to switch sound →</string>
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_previous">Previous</string>
+    <string name="action_next">Next</string>
+    <string name="action_about">About</string>
+    <string name="action_privacy">Privacy Policy</string>
+    <string name="speed_format">%.1f m/s</string>
+    <string name="speed_idle">- m/s</string>
+    <string name="throttle_format">throttle %d%%</string>
+    <string name="banner_placeholder">Banner ad slot (AdMob placeholder)</string>
+
+    <!-- Notification -->
+    <string name="notif_playing">Sound playing</string>
+
+    <!-- Safety notice (first-launch dialog) -->
+    <string name="safety_title">Safety Notice</string>
+    <string name="safety_message">• Do not use this app while driving or riding.\n• Keep ambient sound audible — do not block environmental audio.\n• Comply with all local laws and regulations.\n• The developer is not liable for any damage or injury arising from use of this app.</string>
+    <string name="safety_understand">I Understand</string>
+
+    <!-- About -->
+    <string name="about_title">About</string>
+    <string name="about_desc">PocketV8 is a motion-to-sound simulator. It uses the phone\'s IMU to sense motion and synthesizes engine sound waves in real time, played back over headphones or Bluetooth. All synthesis runs on-device.</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_safety_footer">Safety: do not use while driving or riding. Keep ambient sound audible. Comply with local laws. The developer is not liable for any damage or injury.</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy Policy</string>
+</resources>

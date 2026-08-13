@@ -1,0 +1,51 @@
+# ---- Local toolchain (JDK / Gradle / Android SDK / NDK / CMake) - never commit ----
+/tools/
+
+# ---- Gradle / build outputs ----
+.gradle/
+build/
+app/build/
+app/.cxx/
+.cxx/
+.kotlin/
+/local.properties
+
+# ---- IDE / OS ----
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# ---- Built artifacts ----
+*.apk
+*.aab
+
+# ---- Release signing secrets ----
+/keystore.properties
+/app/keystore/
+
+# ---- WSL metadata ----
+*:Zone.Identifier
+
+# Stray / intermediate images (not project source)
+794150c194cd48.png
+b7efe04965c928.png
+icon_fg_1024.png
+fav_clean.png
+
+# ---- Sample source material (large audio; wavetables are generated from these) ----
+/samples/
+
+# root-level source video (robot sample)
+/robots.mp4
+
+# ---- Extra signing / build secrets (release checklist) ----
+*.jks
+*.keystore
+local.properties
+signing.properties
+/build/
+/.gradle/
+
+# local-only analysis script (references local sample files, not for public repo)
+analyze_samples.py

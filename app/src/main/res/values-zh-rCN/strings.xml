@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">老虎不发威</string>
+    <string name="app_subtitle">PocketV8 · 运动声浪模拟器</string>
+
+    <!-- 音色名 -->
+    <string name="preset_name_0">V8肌肉车</string>
+    <string name="preset_name_1">超跑尖叫</string>
+    <string name="preset_name_2">手扶拖拉机</string>
+    <string name="preset_name_3">机器人脚步</string>
+    <string name="preset_name_4">纽北赛车</string>
+
+    <!-- 主界面 -->
+    <string name="hint_swipe_preset">← 滑动或点箭头切换音色 -></string>
+    <string name="action_start">开始</string>
+    <string name="action_stop">停止</string>
+    <string name="action_previous">上一个</string>
+    <string name="action_next">下一个</string>
+    <string name="action_about">关于</string>
+    <string name="action_privacy">隐私政策</string>
+    <string name="speed_format">%.1f m/s</string>
+    <string name="speed_idle">- m/s</string>
+    <string name="throttle_format">油门 %d%%</string>
+    <string name="banner_placeholder">Banner 广告位（AdMob 占位）</string>
+
+    <!-- 通知 -->
+    <string name="notif_playing">声浪播放中</string>
+
+    <!-- 安全提示（首次启动弹窗） -->
+    <string name="safety_title">安全提示</string>
+    <string name="safety_message">• 禁止在驾驶或骑行时使用本应用。\n• 请保持环境音可闻，避免遮挡周围声音。\n• 请遵守当地法律法规。\n• 对于因使用本应用造成的任何损失或伤害，开发者不承担责任。</string>
+    <string name="safety_understand">我已了解</string>
+
+    <!-- 关于 -->
+    <string name="about_title">关于</string>
+    <string name="about_desc">PocketV8 是一款运动声浪模拟器。它通过手机 IMU 感知运动，实时合成引擎声浪，经耳机或蓝牙播放。全部合成在本地完成。</string>
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_safety_footer">安全提示：禁止在驾驶或骑行时使用；保持环境音可闻；遵守当地法规；开发者不对任何损失或伤害承担责任。</string>
+
+    <!-- 隐私 -->
+    <string name="privacy_title">隐私政策</string>
+</resources>
